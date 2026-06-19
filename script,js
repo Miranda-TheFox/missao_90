@@ -1,0 +1,3 @@
+const formulario = document.getElementById('formcontato');
+const btnLimpar = document.getElementById('btnLimpar');
+const mensagem = document.getElementById('mensagem');
